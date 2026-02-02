@@ -1,0 +1,11 @@
+/* src/components/Board/Board.module.css */
+
+.board {
+  --cell-size: 30px; /* Define a consistent cell size */
+  display: grid;
+  background-color: var(--color-empty);
+  border: 4px solid var(--border-color);
+  border-radius: 5px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4), inset 0 0 10px rgba(0, 255, 255, 0.2); /* Neon effect */
+  overflow: hidden; /* Ensure pieces don't overflow */
+}
